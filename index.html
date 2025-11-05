@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>display flex</title>
+        <style>
+            body {
+                background-color: rgba(180, 180, 180, 0.384);
+            }
+            .container {
+                background-color: lightgray;
+                display: flex;
+                border: 3.6px solid #000;
+                border-radius: 6px;
+                box-shadow: 1px 1px 3px black;
+                padding: 12px;
+                height: 100px;
+            }
+            .Link {
+                background-color: rgba(133, 128, 128, 0.322);
+                color: white;
+                margin: 5px;
+                padding: 20px;
+                text-align: center;
+                border: 1px dotted #000;
+                border-radius: 10px;
+                flex: 2;
+                box-shadow: 1px 1px 3px black;
+                font-family: 'Courier New', Courier, monospace;
+            }
+            .nagłówek {
+                text-align: center;
+                border: 1px solid black;
+                padding: 10px;
+                margin: 10px;
+                border-radius: 10px;
+                box-shadow: 1.5px 1.5px 3px black;
+                font-family: Arial, sans-serif;
+            }
+            .body {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                border: 2px solid black;
+                border-radius: 10px;
+                padding: 20px;
+                margin: 20px;
+                background-color: lightgray;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="body">
+        <h1 class="nagłówek">Linki</h1>
+        <div class="container">
+
+            <div class="Link">
+                <p><strong>Linki</strong></p>
+            </div>
+
+            <div class="Link">
+                <p><strong>Linki</strong></p>
+            </div>
+
+            <div class="Link">
+                <p><strong>Linki</strong></p>
+            </div>
+        </div>
+        </div>
+    </body>
+</html>
